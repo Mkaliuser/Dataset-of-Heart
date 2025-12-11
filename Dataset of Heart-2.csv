@@ -1,0 +1,304 @@
+sex,cp,thalachh,exng,oldpeak,slope,ca,thall,class
+Male,Asymptomatic,150,No,2.3,Flat,0,1,1
+Male,Atypical Angina,187,No,3.5,Up Sloping,0,2,1
+Female,Typical Angina,172,No,1.4,Flat,0,2,1
+Male,Typical Angina,178,No,0.8,Flat,0,2,1
+Female,Non-Angina,163,Yes,0.6,Flat,0,2,1
+Male,Non-Angina,148,No,0.4,Up Sloping,0,1,1
+Female,Typical Angina,153,No,1.3,Up Sloping,0,2,1
+Male,Typical Angina,173,No,0,Flat,0,3,1
+Male,Atypical Angina,162,No,0.5,Flat,0,3,1
+Male,Atypical Angina,174,No,1.6,Flat,0,2,1
+Male,Non-Angina,160,No,1.2,Flat,0,2,1
+Female,Atypical Angina,139,No,0.2,Flat,0,2,1
+Male,Typical Angina,171,No,0.6,Flat,0,2,1
+Male,Asymptomatic,144,Yes,1.8,Up Sloping,0,2,1
+Female,Asymptomatic,162,No,1,Flat,0,2,1
+Female,Atypical Angina,158,No,1.6,Up Sloping,0,2,1
+Female,Atypical Angina,172,No,0,Flat,0,2,1
+Female,Asymptomatic,114,No,2.6,Down Sloping,0,2,1
+Male,Non-Angina,171,No,1.5,Flat,0,2,1
+Female,Asymptomatic,151,No,1.8,Flat,2,2,1
+Male,Non-Angina,161,No,0.5,Up Sloping,0,3,1
+Male,Atypical Angina,179,Yes,0.4,Flat,0,2,1
+Male,Non-Angina,178,No,0,Flat,0,2,1
+Male,Atypical Angina,137,Yes,1,Up Sloping,0,2,1
+Male,Asymptomatic,178,Yes,1.4,Flat,0,3,1
+Female,Typical Angina,162,No,0.4,Flat,2,2,1
+Male,Atypical Angina,157,No,1.6,Flat,0,2,1
+Male,Atypical Angina,123,No,0.6,Flat,0,2,1
+Female,Atypical Angina,157,No,0.8,Flat,1,2,1
+Male,Atypical Angina,152,No,1.2,Down Sloping,0,2,1
+Female,Typical Angina,168,No,0,Flat,1,2,1
+Male,Non-Angina,140,No,0.4,Flat,0,3,1
+Male,Typical Angina,188,No,0,Flat,0,2,1
+Male,Atypical Angina,152,No,0.5,Down Sloping,1,2,1
+Male,Asymptomatic,125,Yes,1.4,Flat,1,2,1
+Female,Atypical Angina,160,Yes,1.4,Up Sloping,0,2,1
+Female,Atypical Angina,170,No,0,Flat,0,2,1
+Male,Atypical Angina,165,No,1.6,Flat,0,3,1
+Female,Atypical Angina,148,No,0.8,Flat,0,2,1
+Female,Atypical Angina,151,No,0.8,Flat,0,2,1
+Female,Atypical Angina,142,No,1.5,Flat,1,2,1
+Male,Typical Angina,180,No,0.2,Up Sloping,0,2,1
+Male,Non-Angina,148,Yes,3,Up Sloping,0,2,1
+Female,Non-Angina,143,No,0.4,Up Sloping,0,2,1
+Male,Atypical Angina,182,No,0,Flat,0,2,1
+Male,Typical Angina,172,No,0.2,Flat,0,2,1
+Male,Atypical Angina,180,No,0,Flat,0,2,1
+Male,Atypical Angina,156,No,0,Flat,0,2,1
+Female,Atypical Angina,115,No,0,Flat,0,2,1
+Female,Non-Angina,160,No,0,Flat,0,2,1
+Female,Atypical Angina,149,No,0.5,Flat,0,2,1
+Male,Non-Angina,151,No,0.4,Up Sloping,0,2,1
+Male,Atypical Angina,146,No,1.8,Up Sloping,3,3,1
+Female,Atypical Angina,175,No,0.6,Up Sloping,0,2,1
+Female,Atypical Angina,172,No,0,Flat,0,2,1
+Male,Typical Angina,158,No,0.8,Flat,1,2,1
+Male,Non-Angina,186,No,0,Flat,0,2,1
+Male,Non-Angina,185,No,0,Flat,0,2,1
+Male,Asymptomatic,174,No,0,Flat,0,2,1
+Female,Non-Angina,159,No,0,Flat,1,2,1
+Female,Atypical Angina,130,No,0,Flat,1,2,1
+Male,Typical Angina,156,No,0,Flat,0,3,1
+Male,Asymptomatic,190,No,0,Up Sloping,0,1,1
+Male,Typical Angina,132,No,0,Up Sloping,0,1,1
+Male,Atypical Angina,165,No,0,Flat,0,2,1
+Female,Non-Angina,182,No,1.4,Flat,0,2,1
+Male,Atypical Angina,143,Yes,1.2,Up Sloping,0,2,1
+Female,Typical Angina,175,No,0.6,Up Sloping,0,2,1
+Male,Typical Angina,170,No,0,Flat,0,2,1
+Female,Non-Angina,163,No,0,Flat,0,2,1
+Male,Atypical Angina,147,No,0.4,Up Sloping,0,3,1
+Male,Atypical Angina,154,Yes,0,Flat,1,3,1
+Male,Typical Angina,202,No,0,Flat,0,2,1
+Male,Non-Angina,186,Yes,0,Flat,0,2,1
+Female,Atypical Angina,165,No,0.2,Up Sloping,0,2,1
+Female,Typical Angina,161,No,1.4,Up Sloping,0,2,1
+Male,Atypical Angina,166,No,2.4,Up Sloping,0,2,1
+Male,Typical Angina,164,Yes,0,Flat,0,2,1
+Male,Typical Angina,184,No,0,Flat,0,2,1
+Male,Atypical Angina,154,Yes,0.6,Up Sloping,0,3,1
+Male,Atypical Angina,179,No,0,Flat,0,2,1
+Male,Typical Angina,170,No,0,Flat,0,2,1
+Female,Atypical Angina,160,No,0,Flat,1,2,1
+Male,Asymptomatic,178,No,1.2,Up Sloping,0,3,1
+Female,Non-Angina,122,No,0.6,Up Sloping,0,2,1
+Female,Atypical Angina,160,No,1.6,Up Sloping,0,3,1
+Male,Atypical Angina,151,No,1,Flat,1,3,1
+Male,Typical Angina,156,No,0,Flat,0,3,1
+Female,Atypical Angina,158,No,1.6,Up Sloping,0,2,1
+Female,Non-Angina,122,No,1,Up Sloping,0,2,1
+Male,Atypical Angina,175,No,0,Flat,2,2,1
+Male,Non-Angina,168,Yes,0,Flat,0,3,1
+Male,Atypical Angina,169,No,0,Flat,3,2,1
+Female,Typical Angina,159,Yes,0,Flat,1,2,1
+Female,Typical Angina,138,No,0,Up Sloping,0,2,1
+Male,Non-Angina,111,Yes,0,Flat,0,3,1
+Female,Non-Angina,157,No,1.2,Up Sloping,0,2,1
+Male,Non-Angina,147,No,0.1,Flat,3,3,1
+Male,Atypical Angina,162,No,1.9,Flat,1,2,1
+Male,Atypical Angina,173,No,0,Flat,3,2,1
+Male,Asymptomatic,178,No,0.8,Flat,2,2,1
+Male,Asymptomatic,145,No,4.2,Flat,0,3,1
+Female,Typical Angina,179,No,0,Flat,2,2,1
+Male,Atypical Angina,194,No,0.8,Up Sloping,0,3,1
+Male,Atypical Angina,163,No,0,Flat,0,2,1
+Female,Atypical Angina,115,No,1.5,Up Sloping,0,2,1
+Male,Asymptomatic,131,No,0.1,Up Sloping,1,2,1
+Female,Non-Angina,152,Yes,0.2,Up Sloping,0,2,1
+Female,Typical Angina,162,No,1.1,Flat,0,2,1
+Female,Non-Angina,159,No,0,Flat,0,2,1
+Female,Non-Angina,154,Yes,0,Flat,0,2,1
+Male,Atypical Angina,173,No,0.2,Flat,1,3,1
+Female,Atypical Angina,133,No,0.2,Flat,0,3,1
+Male,Non-Angina,161,No,0,Flat,0,3,1
+Male,Typical Angina,155,No,0,Flat,0,2,1
+Female,Atypical Angina,170,No,0,Flat,0,2,1
+Male,Atypical Angina,168,No,2,Up Sloping,0,2,1
+Male,Asymptomatic,162,No,1.9,Up Sloping,0,3,1
+Female,Typical Angina,172,No,0,Flat,0,2,1
+Female,Non-Angina,152,Yes,0,Up Sloping,0,2,1
+Female,Non-Angina,122,No,2,Up Sloping,2,2,1
+Male,Non-Angina,182,No,0,Flat,0,2,1
+Female,Atypical Angina,172,Yes,0,Flat,0,2,1
+Female,Atypical Angina,167,No,0,Flat,0,2,1
+Female,Atypical Angina,179,No,0,Flat,0,2,1
+Female,Typical Angina,192,No,0.7,Flat,0,2,1
+Male,Non-Angina,143,No,0.1,Flat,0,2,1
+Female,Atypical Angina,172,No,0,Flat,1,2,1
+Female,Atypical Angina,169,No,0.1,Up Sloping,0,2,1
+Female,Typical Angina,121,Yes,0.2,Flat,1,2,1
+Female,Atypical Angina,163,No,0,Flat,1,2,1
+Female,Typical Angina,162,No,0,Up Sloping,0,2,1
+Male,Typical Angina,162,No,0,Flat,0,2,1
+Male,Typical Angina,153,No,0,Flat,0,2,1
+Female,Typical Angina,163,No,0,Flat,0,2,1
+Female,Non-Angina,163,No,0,Flat,0,2,1
+Female,Atypical Angina,96,No,0,Flat,0,2,1
+Male,Typical Angina,140,No,0,Flat,0,2,1
+Male,Non-Angina,126,Yes,1.5,Up Sloping,0,1,1
+Male,Non-Angina,105,Yes,0.2,Up Sloping,1,3,1
+Female,Atypical Angina,157,No,0.6,Flat,0,2,1
+Male,Non-Angina,181,No,1.2,Up Sloping,0,2,1
+Female,Atypical Angina,173,No,0,Up Sloping,0,2,1
+Female,Non-Angina,142,No,0.3,Flat,2,2,1
+Female,Atypical Angina,116,No,1.1,Up Sloping,0,2,1
+Male,Typical Angina,143,No,0,Flat,0,2,1
+Female,Atypical Angina,149,No,0.3,Up Sloping,1,2,1
+Female,Asymptomatic,171,No,0.9,Flat,0,2,1
+Male,Atypical Angina,169,No,0,Flat,0,2,1
+Male,Atypical Angina,150,No,0,Flat,0,2,1
+Male,Non-Angina,138,No,2.3,Flat,0,1,1
+Female,Non-Angina,125,No,1.6,Up Sloping,0,2,1
+Male,Asymptomatic,155,No,0.6,Up Sloping,0,3,1
+Female,Atypical Angina,152,No,0,Up Sloping,1,2,1
+Female,Atypical Angina,152,No,0,Up Sloping,0,2,1
+Female,Non-Angina,131,No,0.6,Up Sloping,0,2,1
+Male,Atypical Angina,179,No,0,Flat,0,2,1
+Male,Typical Angina,174,No,0,Flat,0,2,1
+Male,Typical Angina,144,No,0.4,Up Sloping,3,3,1
+Male,Typical Angina,163,No,0,Flat,0,3,1
+Male,Typical Angina,169,No,0,Down Sloping,0,2,1
+Female,Typical Angina,166,No,1.2,Flat,0,2,1
+Male,Typical Angina,182,No,0,Flat,0,2,1
+Male,Atypical Angina,173,No,0,Flat,2,2,1
+Male,Atypical Angina,173,No,0,Flat,3,2,1
+Male,Non-Angina,108,Yes,1.5,Up Sloping,3,2,0
+Male,Non-Angina,129,Yes,2.6,Up Sloping,2,3,0
+Female,Non-Angina,160,No,3.6,Flat,2,2,0
+Male,Non-Angina,147,No,1.4,Up Sloping,1,3,0
+Male,Non-Angina,155,Yes,3.1,Up Sloping,0,3,0
+Male,Atypical Angina,142,Yes,0.6,Up Sloping,1,1,0
+Male,Typical Angina,168,No,1,Down Sloping,0,3,0
+Male,Typical Angina,160,No,1.8,Up Sloping,0,2,0
+Male,Atypical Angina,173,No,3.2,Flat,2,3,0
+Male,Non-Angina,132,Yes,2.4,Up Sloping,2,3,0
+Male,Non-Angina,114,Yes,2,Up Sloping,0,3,0
+Male,Non-Angina,160,Yes,1.4,Flat,2,3,0
+Male,Atypical Angina,158,No,0,Flat,0,2,0
+Male,Non-Angina,120,Yes,2.5,Up Sloping,0,3,0
+Male,Non-Angina,112,Yes,0.6,Up Sloping,1,1,0
+Male,Non-Angina,132,Yes,1.2,Up Sloping,1,3,0
+Female,Non-Angina,114,No,1,Up Sloping,3,3,0
+Female,Non-Angina,169,No,0,Flat,0,2,0
+Male,Atypical Angina,165,No,2.5,Up Sloping,1,3,0
+Male,Non-Angina,128,No,2.6,Up Sloping,0,3,0
+Male,Non-Angina,153,No,0,Flat,1,2,0
+Male,Non-Angina,144,Yes,1.4,Flat,1,3,0
+Male,Non-Angina,109,Yes,2.2,Up Sloping,1,3,0
+Male,Atypical Angina,163,No,0.6,Up Sloping,1,3,0
+Male,Non-Angina,158,No,0,Flat,0,3,0
+Female,Non-Angina,142,Yes,1.2,Up Sloping,0,3,0
+Male,Non-Angina,131,Yes,2.2,Up Sloping,3,3,0
+Male,Non-Angina,113,No,1.4,Up Sloping,1,3,0
+Male,Non-Angina,142,Yes,2.8,Up Sloping,2,3,0
+Male,Atypical Angina,155,No,3,Up Sloping,0,2,0
+Male,Non-Angina,140,Yes,3.4,Flat,0,3,0
+Male,Atypical Angina,147,No,3.6,Up Sloping,0,2,0
+Male,Non-Angina,163,No,0.2,Up Sloping,2,3,0
+Male,Non-Angina,99,Yes,1.8,Up Sloping,2,3,0
+Male,Non-Angina,158,No,0.6,Flat,2,1,0
+Male,Non-Angina,177,No,0,Flat,1,2,0
+Male,Non-Angina,141,Yes,2.8,Up Sloping,1,3,0
+Male,Non-Angina,111,Yes,0.8,Flat,0,3,0
+Male,Atypical Angina,150,Yes,1.6,Up Sloping,0,3,0
+Female,Non-Angina,145,No,6.2,Down Sloping,3,3,0
+Male,Non-Angina,161,Yes,0,Flat,1,3,0
+Male,Non-Angina,142,Yes,1.2,Up Sloping,1,3,0
+Female,Non-Angina,157,No,2.6,Up Sloping,2,3,0
+Male,Atypical Angina,139,No,2,Up Sloping,3,3,0
+Male,Non-Angina,162,Yes,0,Flat,1,3,0
+Male,Atypical Angina,150,No,0.4,Up Sloping,1,3,0
+Male,Non-Angina,140,Yes,3.6,Up Sloping,1,3,0
+Male,Non-Angina,140,No,1.2,Up Sloping,0,3,0
+Female,Non-Angina,146,Yes,1,Up Sloping,0,3,0
+Male,Non-Angina,144,Yes,1.2,Up Sloping,1,2,0
+Female,Non-Angina,136,Yes,3,Up Sloping,0,3,0
+Female,Atypical Angina,97,No,1.2,Up Sloping,1,3,0
+Male,Non-Angina,132,Yes,1.8,Flat,3,3,0
+Male,Non-Angina,127,No,2.8,Up Sloping,1,3,0
+Male,Non-Angina,150,Yes,0,Flat,2,3,0
+Female,Non-Angina,154,No,4,Up Sloping,3,3,0
+Male,Non-Angina,111,Yes,5.6,Flat,0,3,0
+Male,Asymptomatic,174,No,1.4,Up Sloping,1,2,0
+Female,Non-Angina,133,Yes,4,Up Sloping,2,3,0
+Male,Non-Angina,126,Yes,2.8,Up Sloping,1,3,0
+Male,Non-Angina,125,Yes,2.6,Up Sloping,0,3,0
+Male,Typical Angina,103,No,1.4,Up Sloping,1,3,0
+Male,Non-Angina,130,Yes,1.6,Up Sloping,0,3,0
+Male,Asymptomatic,159,No,0.2,Up Sloping,0,3,0
+Male,Atypical Angina,131,Yes,1.8,Up Sloping,0,3,0
+Male,Atypical Angina,152,No,0,Flat,0,2,0
+Male,Non-Angina,124,No,1,Up Sloping,3,3,0
+Male,Non-Angina,145,Yes,0.8,Up Sloping,1,3,0
+Male,Non-Angina,96,Yes,2.2,Flat,1,2,0
+Male,Non-Angina,109,No,2.4,Up Sloping,3,2,0
+Male,Non-Angina,173,Yes,1.6,Flat,0,3,0
+Male,Non-Angina,171,No,0,Flat,2,3,0
+Male,Non-Angina,170,No,1.2,Up Sloping,2,3,0
+Male,Non-Angina,162,Yes,0,Flat,3,2,0
+Male,Non-Angina,156,Yes,0,Flat,0,3,0
+Male,Atypical Angina,112,Yes,2.9,Up Sloping,1,3,0
+Female,Non-Angina,143,Yes,0,Up Sloping,0,2,0
+Male,Non-Angina,132,No,2,Up Sloping,2,1,0
+Male,Non-Angina,88,Yes,1.2,Up Sloping,1,3,0
+Male,Non-Angina,105,Yes,2.1,Up Sloping,1,1,0
+Male,Non-Angina,166,No,0.5,Up Sloping,0,3,0
+Female,Non-Angina,150,Yes,1.9,Up Sloping,2,3,0
+Male,Typical Angina,120,Yes,0,Up Sloping,3,1,0
+Male,Typical Angina,195,No,0,Flat,1,3,0
+Male,Atypical Angina,146,No,2,Up Sloping,3,3,0
+Male,Non-Angina,122,Yes,4.2,Up Sloping,3,3,0
+Male,Non-Angina,143,Yes,0.1,Up Sloping,3,3,0
+Female,Non-Angina,106,No,1.9,Up Sloping,3,2,0
+Male,Non-Angina,125,Yes,0.9,Up Sloping,2,2,0
+Male,Asymptomatic,125,No,0,Flat,0,2,0
+Male,Non-Angina,147,Yes,0,Up Sloping,3,3,0
+Male,Non-Angina,130,Yes,3,Up Sloping,2,3,0
+Male,Non-Angina,126,Yes,0.9,Up Sloping,0,3,0
+Female,Non-Angina,154,Yes,1.4,Up Sloping,0,2,0
+Male,Asymptomatic,182,Yes,3.8,Up Sloping,0,3,0
+Female,Non-Angina,165,Yes,1,Up Sloping,2,3,0
+Male,Non-Angina,160,No,0,Flat,1,2,0
+Male,Non-Angina,95,Yes,2,Up Sloping,2,3,0
+Female,Non-Angina,169,Yes,1.8,Up Sloping,2,2,0
+Male,Non-Angina,108,Yes,0,Up Sloping,1,2,0
+Male,Non-Angina,132,Yes,0.1,Flat,1,2,0
+Female,Non-Angina,117,Yes,3.4,Up Sloping,0,2,0
+Male,Atypical Angina,126,No,0.8,Flat,3,2,0
+Male,Non-Angina,116,Yes,3.2,Up Sloping,2,2,0
+Male,Non-Angina,103,Yes,1.6,Down Sloping,0,3,0
+Male,Non-Angina,144,No,0.8,Flat,0,3,0
+Male,Asymptomatic,145,No,2.6,Up Sloping,2,2,0
+Male,Non-Angina,71,No,1,Up Sloping,0,2,0
+Male,Non-Angina,156,No,0.1,Flat,1,3,0
+Male,Non-Angina,118,Yes,1,Up Sloping,1,2,0
+Male,Non-Angina,168,No,1,Flat,2,3,0
+Male,Non-Angina,105,No,2,Up Sloping,1,3,0
+Male,Typical Angina,141,No,0.3,Flat,0,3,0
+Female,Typical Angina,152,No,0,Flat,2,2,0
+Male,Non-Angina,125,Yes,3.6,Up Sloping,1,2,0
+Male,Non-Angina,125,Yes,1.8,Up Sloping,0,1,0
+Male,Non-Angina,156,Yes,1,Up Sloping,0,1,0
+Male,Atypical Angina,134,No,2.2,Up Sloping,1,1,0
+Male,Non-Angina,181,No,0,Flat,0,3,0
+Male,Non-Angina,138,Yes,1.9,Flat,1,3,0
+Male,Non-Angina,120,Yes,1.8,Up Sloping,2,3,0
+Male,Asymptomatic,162,No,0.8,Flat,2,2,0
+Male,Typical Angina,164,No,0,Flat,1,2,0
+Male,Non-Angina,143,Yes,3,Up Sloping,1,3,0
+Female,Non-Angina,130,Yes,2,Up Sloping,1,3,0
+Male,Non-Angina,161,No,0,Flat,1,3,0
+Male,Non-Angina,140,No,4.4,Up Sloping,3,1,0
+Female,Non-Angina,146,Yes,2.8,Up Sloping,2,1,0
+Male,Atypical Angina,150,No,0.8,Up Sloping,0,3,0
+Male,Non-Angina,144,Yes,2.8,Flat,0,1,0
+Male,Non-Angina,144,Yes,4,Flat,2,3,0
+Female,Non-Angina,136,Yes,0,Up Sloping,0,2,0
+Male,Non-Angina,90,No,1,Up Sloping,2,1,0
+Female,Non-Angina,123,Yes,0.2,Up Sloping,0,3,0
+Male,Asymptomatic,132,No,1.2,Up Sloping,0,3,0
+Male,Non-Angina,141,No,3.4,Up Sloping,2,3,0
+Male,Non-Angina,115,Yes,1.2,Up Sloping,1,3,0
+Female,Typical Angina,174,No,0,Up Sloping,1,2,0
